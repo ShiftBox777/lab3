@@ -1,0 +1,17 @@
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 0
+skinparam defaultFontName Arial
+skinparam defaultFontSize 15
+skinparam defaultFontColor #202B3A
+skinparam ArrowColor #536176
+skinparam activity {
+  BackgroundColor #F6F8FC
+  BorderColor #536176
+  DiamondBackgroundColor #FFF1CC
+  DiamondBorderColor #536176
+  StartColor #536176
+  EndColor #536176
+  FontColor #202B3A
+}
+skinparam conditionStyle InsideDiamond
